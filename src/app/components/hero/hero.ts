@@ -17,7 +17,7 @@ export class HeroComponent implements AfterViewInit {
     const root = this.host.nativeElement;
     const tl = gsap.timeline({ defaults: { ease: 'power3.out' } });
 
-    tl.from(root.querySelectorAll('.hero-eyebrow'), { opacity: 0, y: 12, duration: 0.5 })
+    tl.from(root.querySelectorAll('.hero-avatar, .hero-eyebrow'), { opacity: 0, y: 12, duration: 0.5, stagger: 0.05 })
       .from(root.querySelectorAll('.hero-line'), { opacity: 0, y: 26, duration: 0.7, stagger: 0.08 }, '-=0.2')
       .from(root.querySelectorAll('.hero-sub'), { opacity: 0, y: 16, duration: 0.6 }, '-=0.35')
       .from(root.querySelectorAll('.hero-cta'), { opacity: 0, y: 12, duration: 0.5, stagger: 0.06 }, '-=0.3')

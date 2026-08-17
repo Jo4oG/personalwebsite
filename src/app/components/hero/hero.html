@@ -1,7 +1,13 @@
 <section id="home" class="hero">
   <div class="hero-inner">
     <div class="hero-copy">
-      <span class="hero-eyebrow font-mono">SOFTWARE ENGINEER × PRODUCT MANAGER</span>
+      <div class="hero-avatar-row">
+        <span class="hero-avatar">
+          <img [src]="profile.photo" [alt]="profile.name" />
+          <span class="hero-avatar-dot"></span>
+        </span>
+        <span class="hero-eyebrow font-mono">SOFTWARE ENGINEER × PRODUCT MANAGER</span>
+      </div>
 
       <h1 class="hero-heading">
         <span class="hero-line">{{ profile.name }}</span>

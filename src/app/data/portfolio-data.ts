@@ -1,7 +1,9 @@
 // ─────────────────────────────────────────────────────────────────────────
 // PORTFOLIO CONTENT
 // This is the single source of truth for everything on the site.
-// Anything wrapped in [ADD ...] is a placeholder — replace before publishing.
+// Sourced from João's CV (BPI / CAVida / SIBS project details, education,
+// contacts) plus his own framing of that work as a software engineer.
+// Anything wrapped in [ADD ...] is still a placeholder — replace before publishing.
 // ─────────────────────────────────────────────────────────────────────────
 
 export interface Skill {
@@ -41,11 +43,12 @@ export const PROFILE = {
   headline: 'Software Engineer → Product Manager',
   role: 'Product Manager, ex-Software Engineer',
   tagline: 'I don’t just ask what to build — I’ve shipped the code underneath it.',
-  bio: `Software engineer with hands-on experience across multiple languages and stacks, built mostly
-        in banking and insurance — environments where "it works on my machine" isn't good enough.
-        Now moving that engineering depth into product management: fluent in what engineering teams
-        need to hear, and in what the business needs to see.`,
-  location: '[ADD LOCATION]',
+  bio: `Computer Engineer (FCUL) with 4 years of consulting experience at Neyond, working as a
+        software engineer on high-stakes banking, insurance, and payments platforms — BPI, CAVida,
+        and SIBS. Now moving that engineering depth into product management: fluent in what
+        engineering teams need to hear, and in what the business needs to see.`,
+  location: 'Lisbon, Portugal',
+  photo: '/joao-galveias.jpg',
 };
 
 export const STATUS_LABEL = 'All systems operational';
@@ -60,87 +63,96 @@ export const SKILLS: Skill[] = [
 // Newest first, like a real changelog.
 export const CHANGELOG: ChangelogEntry[] = [
   {
-    version: 'v4.0.0',
+    version: 'v5.0.0',
     date: '[ADD DATE]',
-    title: 'Pivoted into Product Management',
+    title: 'Pivoting into Product Management',
     company: '',
     description:
       'Made the leap from writing the code to deciding what gets written: taking engineering depth into product strategy, roadmapping, and cross-functional delivery.',
     tags: ['Product Strategy', 'Roadmapping', 'Stakeholder Management'],
   },
   {
+    version: 'v4.0.0',
+    date: '[ADD DATE]',
+    title: 'BPI — New Mobile App',
+    company: 'Neyond × BPI',
+    description:
+      'Engineering work on BPI’s new retail banking app — defining navigation and functional flows for the app’s core journeys, working closely with business, design, and development to keep requirements, implementation, and product goals in lockstep. Coordinated functional testing and delivery validation through to acceptance.',
+    tags: ['Mobile', 'Banking', 'Digital Channels'],
+  },
+  {
     version: 'v3.0.0',
     date: '[ADD DATE]',
-    title: 'Architected new acquiring infrastructure',
-    company: 'SIBS',
+    title: 'SIBS — Acquiring Project',
+    company: 'Neyond × SIBS',
     description:
-      'Responsible for architecting new acquiring infrastructure for one of the region’s largest payment processors — designing for scale, resilience, and compliance in a systemically critical payments network.',
-    tags: ['Payments', 'Architecture', 'Cloud'],
+      'Worked on modernizing SIBS’ acquiring infrastructure, with a focus on data collection, processing, and operational efficiency at national payments scale. Collaborated with technical teams on automation- and analytics-oriented solutions.',
+    tags: ['Payments', 'Data', 'Automation'],
   },
   {
     version: 'v2.0.0',
     date: '[ADD DATE]',
-    title: 'Owned the new app & digital channels',
-    company: 'BPI',
+    title: 'CAVida — Digital Transformation',
+    company: 'Neyond × CAVida',
     description:
-      'Responsible for the new banking app and digital channels — the customer-facing surface for a major bank’s mobile-first strategy.',
-    tags: ['Mobile', 'Banking', 'Digital Channels'],
+      'Delivered on a digital transformation program for an insurance provider, spanning process and channel modernization end-to-end. Led the delivery team and coordinated the project from initial requirements through to final delivery.',
+    tags: ['Insurance', 'Digital Transformation', 'Team Leadership'],
   },
   {
     version: 'v1.0.0',
-    date: '[ADD DATE]',
-    title: 'Shipped an 8-program suite',
-    company: 'CAVida',
+    date: '2019 — 2022',
+    title: 'Computer Engineering, FCUL',
+    company: 'Faculdade de Ciências da Universidade de Lisboa',
     description:
-      'Delivered a suite of 8 interconnected programs for an insurance provider — spanning a customer-facing mobile app all the way to an internal product management application.',
-    tags: ['Insurance', 'Mobile', 'Internal Tools'],
+      'Bachelor’s degree in Computer Engineering — the foundation everything since has been built on.',
+    tags: ['Education'],
   },
 ];
 
 export const CASE_STUDIES: CaseStudy[] = [
   {
-    id: 'sibs',
-    company: 'SIBS',
-    role: 'Software Engineer — Infrastructure Architecture',
-    title: 'Re-architecting acquiring infrastructure for national-scale payments',
-    problem:
-      '[ADD PROBLEM DETAIL] — the acquiring infrastructure needed to support growing transaction volume, new payment methods, and stricter resilience/compliance requirements.',
-    approach:
-      'Designed and architected the new acquiring infrastructure end-to-end, working across engineering and stakeholder teams to balance scalability, security, and regulatory constraints.',
-    outcome: '[ADD METRIC — e.g. transaction volume supported, uptime, latency improvement]',
-    stack: ['Cloud', 'Payments Systems', 'Distributed Architecture'],
-  },
-  {
     id: 'bpi',
     company: 'BPI',
-    role: 'Software Engineer — App & Digital Channels',
-    title: 'Rebuilding the bank’s app and digital channels',
+    role: 'Software Engineer, Neyond',
+    title: 'Building the new BPI mobile app',
     problem:
-      '[ADD PROBLEM DETAIL] — the bank needed a modern, reliable digital front door for customers across mobile and digital channels.',
+      'BPI needed a modern retail banking app where business requirements, design, and engineering stayed tightly aligned across every customer journey — not just at handoff.',
     approach:
-      'Responsible for the new app and digital channels, working on the systems that power the bank’s customer-facing mobile-first experience.',
-    outcome: '[ADD METRIC — e.g. adoption, app store rating, active users]',
+      'Defined the navigation and functional flows for the app’s main journeys, working directly with business, technology, and design. Stayed close to development to keep requirements, implementation, and product objectives in sync, then ran functional testing and delivery validation through to acceptance.',
+    outcome: '[ADD METRIC — e.g. journeys shipped, adoption, app store rating]',
     stack: ['Mobile', 'Digital Banking', 'API Integration'],
+  },
+  {
+    id: 'sibs',
+    company: 'SIBS',
+    role: 'Software Engineer, Neyond',
+    title: 'Modernizing acquiring infrastructure at national scale',
+    problem:
+      'SIBS’ acquiring infrastructure needed to get more out of its data — better collection, processing, and exploitation — to improve operational efficiency across a systemically important payments network.',
+    approach:
+      'Worked with technical teams to modernize acquiring solutions with a focus on data and automation, designing for the scale, reliability, and analytics needs of national payments infrastructure.',
+    outcome: '[ADD METRIC — e.g. transaction volume supported, efficiency gained]',
+    stack: ['Cloud', 'Payments Systems', 'Data & Analytics'],
   },
   {
     id: 'cavida',
     company: 'CAVida',
-    role: 'Software Engineer',
-    title: 'Shipping an 8-program suite from mobile app to internal product platform',
+    role: 'Software Engineer, Neyond',
+    title: 'Leading delivery on an insurance digital transformation',
     problem:
-      '[ADD PROBLEM DETAIL] — the insurer needed both a customer-facing mobile experience and internal tooling for managing products.',
+      'CAVida needed to modernize its processes and channels as part of a broader digital transformation — with technical solutions that actually matched operational reality on the ground.',
     approach:
-      'Built across a suite of 8 programs spanning the full spectrum — from a customer-facing mobile app to an internal product management application.',
-    outcome: '[ADD METRIC — e.g. programs shipped, internal team efficiency gained]',
-    stack: ['Mobile', 'Internal Tools', 'Insurance Systems'],
+      'Led the delivery team and coordinated the project end-to-end, from requirements gathering with business areas through to implementation — acting as the bridge between technical teams and stakeholders to keep the solution coherent with operational needs.',
+    outcome: '[ADD METRIC — e.g. processes digitized, team size led, timeline]',
+    stack: ['Insurance', 'Digital Transformation', 'Delivery Leadership'],
   },
 ];
 
 export const LINKS: SocialLink[] = [
   { label: 'Email', href: 'mailto:galveias.joao@gmail.com', icon: 'mail' },
-  { label: 'LinkedIn', href: '[ADD LINKEDIN URL]', icon: 'linkedin' },
+  { label: 'LinkedIn', href: 'https://www.linkedin.com/in/joaogalveias/', icon: 'linkedin' },
   { label: 'GitHub', href: '[ADD GITHUB URL]', icon: 'github' },
-  { label: 'Résumé', href: '[ADD RESUME URL]', icon: 'resume' },
+  { label: 'Résumé', href: '/joao-galveias-resume.pdf', icon: 'resume' },
 ];
 
 export interface SectionDef {

@@ -30,17 +30,27 @@ changes.
 
 ## Before you publish — fill these in
 
-Search the codebase for `[ADD` to find every placeholder:
+Content is sourced from João's CV (`CV - João Galveias.pdf`) plus his own framing of
+that work as a software engineer. Search the codebase for `[ADD` to find what's still
+a placeholder:
 
-- **Dates** for each changelog entry (`CHANGELOG` array) — currently ordered
-  CAVida → BPI → SIBS → PM pivot; re-order if that's not chronological.
-- **Metrics/outcomes** for each case study (`CASE_STUDIES` array) — real numbers
-  (users, uptime, revenue, time saved) make the "outcome" column land far harder
-  than an unsupported claim.
-- **Problem details** for each case study — one or two sentences of real context.
-- **Links**: LinkedIn, GitHub, résumé URL in the `LINKS` array (email is
-  pre-filled from your account).
-- **Location** in `PROFILE`, if you want it shown.
+- **Dates** for each changelog entry (`CHANGELOG` array) — order is BPI → SIBS →
+  CAVida (most-recent-first, per the CV's listing order under Neyond); confirm
+  that's actually chronological and add real dates.
+- **Metrics/outcomes** for each case study (`CASE_STUDIES` array) — the CV has no
+  numbers, so these are still open. Real numbers (users, volumes, team size,
+  timeline) make the "outcome" column land far harder than an unsupported claim.
+- **GitHub URL** in the `LINKS` array.
+
+Already filled in from the CV: bio, education (FCUL, Computer Engineering,
+2019–2022), LinkedIn, email, and the headshot/résumé assets below. The phone number
+from the CV was deliberately left off the public site for privacy.
+
+## Assets pulled from the CV
+
+- `public/joao-galveias.jpg` — headshot, cropped from the CV photo, shown in the hero
+- `public/joao-galveias-resume.pdf` — a copy of the CV itself, linked from the
+  Résumé button/command — swap this file if you update your CV later
 
 ## Structure
 
