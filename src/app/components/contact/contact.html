@@ -1,0 +1,29 @@
+<section id="contact" class="contact-section">
+  <div class="contact-inner" appReveal>
+    <span class="section-kicker font-mono">05 — CONTACT</span>
+    <h2>Let's build something.</h2>
+    <p class="contact-copy">
+      Open to product roles, conversations, or just talking shop with people who still
+      remember what it's like to be on call.
+    </p>
+
+    <div class="contact-actions">
+      <button class="copy-btn" (click)="copyEmail()">
+        <span class="font-mono">{{ copied() ? 'Copied to clipboard' : 'galveias.joao@gmail.com' }}</span>
+      </button>
+    </div>
+
+    <div class="contact-links">
+      @for (link of links; track link.label) {
+        <a class="contact-link" [href]="link.href" target="_blank" rel="noopener">
+          {{ link.label }}
+        </a>
+      }
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <span class="font-mono">{{ profile.name }} — built from scratch, Angular + GSAP.</span>
+    <span class="font-mono">© {{ year }}</span>
+  </footer>
+</section>

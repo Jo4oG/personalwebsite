@@ -1,0 +1,43 @@
+<section id="home" class="hero">
+  <div class="hero-inner">
+    <div class="hero-copy">
+      <span class="hero-eyebrow font-mono">SOFTWARE ENGINEER × PRODUCT MANAGER</span>
+
+      <h1 class="hero-heading">
+        <span class="hero-line">{{ profile.name }}</span>
+        <span class="hero-line hero-headline-accent">{{ profile.headline }}</span>
+      </h1>
+
+      <p class="hero-sub">{{ profile.tagline }}</p>
+      <p class="hero-sub hero-bio">{{ profile.bio }}</p>
+
+      <div class="hero-actions">
+        <button class="hero-cta primary" (click)="scrollTo('work')">View case studies</button>
+        <button class="hero-cta ghost" (click)="scrollTo('contact')">Get in touch</button>
+      </div>
+    </div>
+
+    <div class="hero-card font-mono" aria-hidden="true">
+      <div class="hero-card-bar">
+        <span class="hero-card-dot red"></span>
+        <span class="hero-card-dot yellow"></span>
+        <span class="hero-card-dot green"></span>
+        <span class="hero-card-title">joao@career — zsh</span>
+      </div>
+      <div class="hero-card-body">
+        <p><span class="prompt">$</span> whoami</p>
+        <p class="out">joao_galveias</p>
+        <p class="gap"><span class="prompt">$</span> cat role.txt</p>
+        <p class="out">Software Engineer → Product Manager</p>
+        <p class="gap"><span class="prompt">$</span> ./status --check</p>
+        <p class="out ok">[OK] Backend Engineering&nbsp;&nbsp;&nbsp;90%</p>
+        <p class="out ok">[OK] Databases&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;80%</p>
+        <p class="out ok">[OK] Cloud Infrastructure&nbsp;&nbsp;80%</p>
+        <p class="out ok">[OK] Frontend Engineering&nbsp;&nbsp;70%</p>
+        <p class="gap"><span class="prompt">$</span> echo $INDUSTRIES</p>
+        <p class="out">Banking, Insurance, Payments</p>
+        <p class="gap"><span class="prompt">$</span> <span class="cursor">▌</span></p>
+      </div>
+    </div>
+  </div>
+</section>

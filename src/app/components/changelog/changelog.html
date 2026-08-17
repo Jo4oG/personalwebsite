@@ -1,0 +1,40 @@
+<section id="changelog" class="changelog-section">
+  <div class="changelog-inner">
+    <div class="section-heading" appReveal>
+      <span class="section-kicker font-mono">03 — CHANGELOG</span>
+      <h2>A career, versioned.</h2>
+      <p>Every release shipped something real. Here's the log.</p>
+    </div>
+
+    <ol class="timeline">
+      @for (entry of entries; track entry.version; let i = $index) {
+        <li class="entry" [appReveal]="i * 70">
+          <div class="entry-rail">
+            <span class="entry-node"></span>
+            @if (i !== entries.length - 1) {
+              <span class="entry-line"></span>
+            }
+          </div>
+          <div class="entry-card">
+            <div class="entry-head">
+              <span class="entry-version font-mono">{{ entry.version }}</span>
+              <span class="entry-date font-mono">{{ entry.date }}</span>
+            </div>
+            <h3 class="entry-title">
+              {{ entry.title }}
+              @if (entry.company) {
+                <span class="entry-company">— {{ entry.company }}</span>
+              }
+            </h3>
+            <p class="entry-desc">{{ entry.description }}</p>
+            <div class="entry-tags">
+              @for (tag of entry.tags; track tag) {
+                <span class="tag">{{ tag }}</span>
+              }
+            </div>
+          </div>
+        </li>
+      }
+    </ol>
+  </div>
+</section>

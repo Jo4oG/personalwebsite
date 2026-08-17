@@ -1,0 +1,52 @@
+@if (palette.isOpen()) {
+  <div class="backdrop" (click)="close()">
+    <div class="palette" (click)="$event.stopPropagation()" role="dialog" aria-modal="true" aria-label="Command palette">
+      <div class="palette-input-row">
+        <span class="prompt-icon font-mono">$</span>
+        <input
+          #input
+          class="palette-input"
+          type="text"
+          placeholder="Type a command or search…"
+          autocomplete="off"
+          spellcheck="false"
+          [value]="query()"
+          (input)="onQueryChange($any($event.target).value)"
+        />
+        <kbd class="esc font-mono">esc</kbd>
+      </div>
+
+      <div class="palette-list">
+        @for (group of ['Navigate', 'Connect']; track group) {
+          @let groupItems = itemsForGroup(group);
+          @if (groupItems.length) {
+            <div class="group">
+              <span class="group-label font-mono">{{ group }}</span>
+              @for (cmd of groupItems; track cmd.id) {
+                <button
+                  class="cmd-row"
+                  [class.active]="filtered().indexOf(cmd) === activeIndex()"
+                  (mouseenter)="activeIndex.set(filtered().indexOf(cmd))"
+                  (click)="run(cmd)"
+                >
+                  <span>{{ cmd.label }}</span>
+                  <span class="cmd-hint font-mono">{{ cmd.hint }}</span>
+                </button>
+              }
+            </div>
+          }
+        }
+
+        @if (!filtered().length) {
+          <div class="empty font-mono">No matching commands.</div>
+        }
+      </div>
+
+      <div class="palette-footer font-mono">
+        <span><kbd>↑</kbd><kbd>↓</kbd> navigate</span>
+        <span><kbd>↵</kbd> select</span>
+        <span><kbd>esc</kbd> close</span>
+      </div>
+    </div>
+  </div>
+}

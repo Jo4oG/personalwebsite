@@ -1,0 +1,53 @@
+<section id="work" class="work-section">
+  <div class="work-inner">
+    <div class="section-heading" appReveal>
+      <span class="section-kicker font-mono">04 — CASE STUDIES</span>
+      <h2>Selected work.</h2>
+      <p>Problem → approach → outcome, the way a PM would tell it — built by the engineer who shipped it.</p>
+    </div>
+
+    <div class="studies">
+      @for (study of studies; track study.id; let i = $index) {
+        <article class="study" [class.open]="isExpanded(study.id)" [appReveal]="i * 60">
+          <button class="study-head" (click)="toggle(study.id)" [attr.aria-expanded]="isExpanded(study.id)">
+            <div class="study-head-left">
+              <span class="study-index font-mono">0{{ i + 1 }}</span>
+              <div>
+                <span class="study-company">{{ study.company }}</span>
+                <h3 class="study-title">{{ study.title }}</h3>
+              </div>
+            </div>
+            <span class="study-chevron" aria-hidden="true">{{ isExpanded(study.id) ? '−' : '+' }}</span>
+          </button>
+
+          @if (isExpanded(study.id)) {
+            <div class="study-body">
+              <p class="study-role font-mono">{{ study.role }}</p>
+
+              <div class="study-grid">
+                <div>
+                  <span class="study-label">Problem</span>
+                  <p>{{ study.problem }}</p>
+                </div>
+                <div>
+                  <span class="study-label">Approach</span>
+                  <p>{{ study.approach }}</p>
+                </div>
+                <div>
+                  <span class="study-label">Outcome</span>
+                  <p>{{ study.outcome }}</p>
+                </div>
+              </div>
+
+              <div class="study-tags">
+                @for (tag of study.stack; track tag) {
+                  <span class="tag">{{ tag }}</span>
+                }
+              </div>
+            </div>
+          }
+        </article>
+      }
+    </div>
+  </div>
+</section>

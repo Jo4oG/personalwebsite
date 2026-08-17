@@ -1,0 +1,33 @@
+<section id="status" class="status-section">
+  <div class="status-inner">
+    <div class="section-heading" appReveal>
+      <span class="section-kicker font-mono">02 — SYSTEM STATUS</span>
+      <h2>Core competencies, monitored live.</h2>
+      <p>The engineering foundation everything else is built on.</p>
+    </div>
+
+    <div class="panel" [appReveal]="80">
+      <div class="panel-top">
+        <span class="panel-title font-mono">core-systems.status</span>
+        <span class="panel-status font-mono">
+          <span class="dot"></span>
+          {{ statusLabel }}
+        </span>
+      </div>
+
+      <div class="bars">
+        @for (skill of skills; track skill.label) {
+          <div class="bar-row" [attr.data-value]="skill.value">
+            <div class="bar-label">
+              <span>{{ skill.label }}</span>
+              <span class="bar-value font-mono">0%</span>
+            </div>
+            <div class="bar-track">
+              <div class="bar-fill"></div>
+            </div>
+          </div>
+        }
+      </div>
+    </div>
+  </div>
+</section>

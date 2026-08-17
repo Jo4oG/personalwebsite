@@ -1,0 +1,22 @@
+<header class="nav">
+  <div class="nav-inner">
+    <button class="brand" (click)="scrollTo('home')" aria-label="Go to top">
+      <span class="brand-mark">JG</span>
+      <span class="brand-status" aria-hidden="true">
+        <span class="dot"></span>
+        <span class="status-text font-mono">{{ statusLabel }}</span>
+      </span>
+    </button>
+
+    <nav class="links" aria-label="Sections">
+      @for (s of sections; track s.id) {
+        <button class="link" (click)="scrollTo(s.id)">{{ s.label }}</button>
+      }
+    </nav>
+
+    <button class="palette-btn font-mono" (click)="openPalette()" aria-label="Open command palette">
+      <span>Search</span>
+      <kbd>{{ isMac ? '⌘' : 'Ctrl' }}K</kbd>
+    </button>
+  </div>
+</header>
