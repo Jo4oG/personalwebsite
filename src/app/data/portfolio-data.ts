@@ -41,12 +41,12 @@ export const PROFILE = {
   name: 'João Galveias',
   handle: '@joaogalveias',
   headline: 'Software Engineer → Product Manager',
-  role: 'Product Manager, ex-Software Engineer',
+  role: 'Product Manager @ BPI',
   tagline: 'I don’t just ask what to build — I’ve shipped the code underneath it.',
-  bio: `Computer Engineer (FCUL) with 4 years of consulting experience at Neyond, working as a
-        software engineer on high-stakes banking, insurance, and payments platforms — BPI, CAVida,
-        and SIBS. Now moving that engineering depth into product management: fluent in what
-        engineering teams need to hear, and in what the business needs to see.`,
+  bio: `Computer Engineer (FCUL) who spent 4 years in consulting at Neyond, working as a software
+        engineer on high-stakes banking, insurance, and payments platforms — BPI, CAVida, and SIBS.
+        Now a Product Manager on BPI's digital team, working in-house on the same app I once helped
+        engineer — fluent in what engineering teams need to hear, and in what the business needs to see.`,
   location: 'Lisbon, Portugal',
   photo: '/joao-galveias.jpg',
 };
@@ -65,17 +65,17 @@ export const CHANGELOG: ChangelogEntry[] = [
   {
     version: 'v5.0.0',
     date: '[ADD DATE]',
-    title: 'Pivoting into Product Management',
-    company: '',
+    title: 'Joined BPI as Product Manager',
+    company: 'BPI — Digital Team',
     description:
-      'Made the leap from writing the code to deciding what gets written: taking engineering depth into product strategy, roadmapping, and cross-functional delivery.',
+      'Hired by BPI itself onto their digital team as Product Manager — moving in-house to drive product strategy for the same app I once helped engineer as a consultant, this time from the inside.',
     tags: ['Product Strategy', 'Roadmapping', 'Stakeholder Management'],
   },
   {
     version: 'v4.0.0',
     date: '[ADD DATE]',
     title: 'BPI — New Mobile App',
-    company: 'Neyond × BPI',
+    company: 'Neyond × BPI (consulting engagement)',
     description:
       'Engineering work on BPI’s new retail banking app — defining navigation and functional flows for the app’s core journeys, working closely with business, design, and development to keep requirements, implementation, and product goals in lockstep. Coordinated functional testing and delivery validation through to acceptance.',
     tags: ['Mobile', 'Banking', 'Digital Channels'],
@@ -113,7 +113,7 @@ export const CASE_STUDIES: CaseStudy[] = [
   {
     id: 'bpi',
     company: 'BPI',
-    role: 'Software Engineer, Neyond',
+    role: 'Software Engineer, Neyond (consulting engagement — now PM in-house at BPI)',
     title: 'Building the new BPI mobile app',
     problem:
       'BPI needed a modern retail banking app where business requirements, design, and engineering stayed tightly aligned across every customer journey — not just at handoff.',
